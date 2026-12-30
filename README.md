@@ -1,3 +1,5 @@
+<h1 align="center">freezetime: pauses your music when a CS2 round goes live</h1>
+
 <p align="center">
   <img src=".github/assets/banner.png" alt="freezetime: music pauses when the round goes live. Your own stats warn you when you're tilting." width="100%">
 </p>
@@ -17,7 +19,7 @@
 You queue with music on. The round goes live and you're still hearing the chorus over the footsteps. You lose
 three in a row and queue a fourth anyway, because it feels like the next one will turn it around.
 
-**freezetime** sits in the tray while you play CS2. It pauses your music when a round goes live and plays it again
+**freezetime** is a free Windows app that sits in the tray while you play CS2 (Counter-Strike 2). It pauses your music when a round goes live and plays it again
 when you die or the round ends. When you're on a losing streak it tells you how you've done after streaks like
 this before, with your own numbers. It reminds you to take a break, but only between matches, and when you stop
 it shows you how the session went.
@@ -211,6 +213,14 @@ harness/     End-to-end test, fake-cs2, and seed (fills a history for trying the
 ```
 
 Built with [Tauri](https://tauri.app). Set in [Geist](https://vercel.com/font).
+
+## More from Kh8da
+
+- [Lyric Status](https://github.com/Kh8da/lyric-status): live song lyrics on your Discord profile
+- [Snap](https://github.com/Kh8da/Snap): a tiny screenshot tool for Windows
+- [Lurk](https://github.com/Kh8da/lurk): watches Twitch for you and claims the drops
+- [unhidden](https://github.com/Kh8da/unhidden): a Steam account switcher that shows the accounts Steam hides
+- [BestMessageLogger](https://github.com/Kh8da/BestMessageLogger): a Vencord plugin that shows deleted and edited Discord messages
 
 ## License
 
