@@ -45,7 +45,7 @@ Click <b>More info</b>, then <b>Run anyway</b>. Windows remembers the choice.
    cfg folder.
 2. Start CS2, or restart it if it's open. The game reads the file at launch.
 
-The dot next to "waiting for cs2" turns white when the first update arrives. That's it.
+The dot next to "waiting for cs2" turns white when the first update arrives.
 
 ## Features
 
@@ -55,19 +55,18 @@ The dot next to "waiting for cs2" turns white when the first update arrives. Tha
 
 - **Music pauses during rounds.** Whatever is playing pauses when the round goes live and comes back when you die,
   when the round ends, at halftime and between matches. Spotify, browsers, foobar2000, anything that shows up in
-  Windows' media flyout. No account, no API key. Only what was playing gets resumed; if you paused something
-  yourself, it stays paused.
+  Windows' media flyout. You don't need an account or an API key. Only what was playing gets resumed, so if you
+  paused something yourself, it stays paused.
 - **Tilt guard.** After the match that puts you on a losing streak (3 by default), you get a notification like
   *"You've lost 3 in a row. Your win rate after 3 losses in a row is 38% (13 matches), against 52% overall."*
   The numbers come from your own history, and it says so when there isn't enough of it yet.
-- **Break reminders, between matches only.** After 90 minutes of play (or whatever you pick), the reminder comes
-  when a match ends. Never mid-round. Fifteen minutes out of matches counts as a break and resets the clock.
+- **Break reminders, between matches only.** After 90 minutes of play (or whatever you pick), the reminder waits
+  until your match ends. Fifteen minutes out of matches counts as a break and resets the clock.
 - **Session recap.** When you close CS2 or end the session: matches, record, K/D, kills and deaths, your worst
   losing run, and your best and worst maps.
 - **History.** Every Premier and Competitive match you finish, your win rate per map, and how you play after one,
   two, three or four losses in a row.
-- **Small and quiet.** One exe, no installer. It does nothing at all until CS2 sends something, and nothing leaves
-  your PC.
+- **Small.** It's one exe with no installer. It does nothing until CS2 sends something, and nothing leaves your PC.
 
 Only Premier and Competitive count toward your numbers. Music control works in every mode.
 
@@ -108,15 +107,16 @@ scoreboard line. Nothing about other players' positions, the bomb or grenades is
 | Round over, halftime, match over | plays |
 | CS2 closed or crashed | plays |
 
-### Careful by design
+### What it touches
 
-- **It never touches CS2.** No reading or writing game memory, no injecting, no hooks, no looking at the process.
+- **It never touches CS2.** It doesn't read or write game memory, inject or hook anything, or look at the process.
   The only thing it writes in the game's folder is its own cfg file, and **remove file** in settings takes it out
-  again. Nothing here is different from what tournament overlays and Discord or RGB integrations do.
+  again. Tournament overlays and Discord or RGB integrations work the same way.
 - **Only your PC can talk to it.** It listens on `127.0.0.1` only, so nothing on your network can reach it. Every
   update has to carry the token from the cfg file. Requests from web pages are refused outright, so a site you
   have open can't feed it fake matches.
-- **No network, no telemetry.** It makes no connections of its own. Your history stays in a file on your PC.
+- **It doesn't go online.** It makes no connections of its own and has no telemetry. Your history stays in a file on
+  your PC.
 - **Two small registry entries, both for your user only.** One lets Windows show its notifications under its own
   name (`HKCU\Software\Classes\AppUserModelId\app.freezetime`). The other is "Start with Windows", only if you
   turn it on.
